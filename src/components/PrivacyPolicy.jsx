@@ -198,7 +198,7 @@ function PrivacyPolicy() {
 
         <h3 id="cipherrush-sharing">12.4 Who it’s shared with</h3>
         <p>
-          Only with the service providers that host and run CipherRush’s servers and database (who may only use it to provide that service to us), with Google or Apple when you choose to sign in with them, and with authorities when the law requires it, as described in section 4.
+          Only with the service providers that host and run CipherRush’s servers and database (who may only use it to provide that service to us), with Google or Apple when you choose to sign in with them, and with authorities when the law requires it, as described in section 4. In the iOS and Android apps, non-personalised ad requests, including your device’s advertising ID on Android, also go to the ad networks listed in section 12.1 (Unity LevelPlay, Unity Ads, ironSource Ads, Meta Audience Network, Google AdMob and, on Android only, Start.io), solely to serve and measure ads and prevent ad fraud.
         </p>
 
         <h3 id="cipherrush-retention">12.5 How long we keep it</h3>
