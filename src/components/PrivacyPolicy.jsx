@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { ArrowLeft } from 'lucide-react';
 
-const LAST_UPDATED = 'October 21, 2026';
+const LAST_UPDATED = 'December 8, 2026';
 
 function PrivacyPolicy() {
   useEffect(() => {
@@ -163,7 +163,23 @@ function PrivacyPolicy() {
           <li><strong>Sign-in cookies:</strong> CipherRush uses strictly necessary cookies to keep you signed in (a short-lived session cookie and a longer-lived refresh cookie). It also saves small settings on your device, such as whether you’ve already seen the intro screen.</li>
         </ul>
         <p>
-          CipherRush does <strong>not</strong> collect your precise location, contacts, photos, camera or microphone. It shows no ads and contains no third-party advertising or analytics trackers, and we don’t sell your information or share it for targeted advertising.
+          <strong>Ads (iOS and Android apps only):</strong> the apps show ads, including optional rewarded ads you can choose to watch for an in-game bonus. Ads are served through Unity LevelPlay, which picks an ad from Unity Ads, ironSource Ads, Meta Audience Network, Google AdMob and, on Android only, Start.io. To show ads, count them and prevent ad fraud, these companies’ software in the app receives your IP address (from which they may estimate a rough location), device and app details (such as model, operating system, language and connection type), how you interact with the ads and, on Android, your device’s advertising ID. When you finish a rewarded ad, LevelPlay sends our server a random internal account number so we can give you the bonus; it is not your username or email address. The web version of CipherRush shows no ads.
+        </p>
+        <p>
+          <strong>Non-personalised ads only:</strong> we ask every ad network for non-personalised ads. We don’t use your information to target ads, and we don’t track you across other companies’ apps or websites. On iPhone and iPad, CipherRush never asks for permission to track you, so it can’t access your device’s advertising identifier (IDFA). Each ad company handles the information it receives under its own privacy policy: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity</a> (Unity Ads, ironSource Ads and LevelPlay), <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener noreferrer">Meta</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a> and <a href="https://www.start.io/policy/privacy-policy-site/" target="_blank" rel="noopener noreferrer">Start.io</a>.
+        </p>
+        <p>
+          <strong>Anonymous usage stats:</strong> the apps send us anonymous usage stats, such as which screens and features are used and whether an ad was available. They carry only the app’s platform and version and a random number made fresh each time the app opens. They never include your account, email address, IP address, or a device or advertising ID. We keep them for 90 days.
+        </p>
+        <p><strong>Your choices:</strong></p>
+        <ul>
+          <li><strong>Usage stats:</strong> turn off “Share anonymous usage stats” in the app under Profile → Preferences.</li>
+          <li><strong>Android:</strong> to stop apps using your advertising ID, go to Settings → Google → Ads (or Settings → Privacy → Ads) and delete or reset it.</li>
+          <li><strong>iPhone and iPad:</strong> CipherRush doesn’t ask to track you. You can also stop every app from asking, under Settings → Privacy &amp; Security → Tracking.</li>
+          <li><strong>Rewarded ads</strong> are always optional. You can play without watching them.</li>
+        </ul>
+        <p>
+          CipherRush does <strong>not</strong> collect your precise location, contacts, photos, camera or microphone, and we don’t sell your information.
         </p>
 
         <h3 id="cipherrush-public">12.2 What other players can see</h3>
