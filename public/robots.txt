@@ -1,5 +1,5 @@
 # robots.txt — AximoIX (aximoix.com)
-# Updated: 2026-10-21
+# Updated: 2026-12-14
 
 # ——— Default: allow all crawlers ———
 User-agent: *
@@ -12,6 +12,22 @@ Disallow: /__pycache__
 
 # ——— Google ———
 User-agent: Googlebot
+Allow: /
+
+# ——— Google ad crawlers (app-ads.txt / ads.txt and ad review) ———
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: AdsBot-Google-Mobile
+Allow: /
+
+User-agent: Google-Display-Ads-Bot
+Allow: /
+
+User-agent: Google-adstxt
 Allow: /
 
 # Opt into Google AI training extraction
