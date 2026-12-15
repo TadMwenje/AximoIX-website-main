@@ -7,7 +7,9 @@ export const EFFECTIVE_DATE = 'December 15, 2026';
 export const PUBLISHER = 'AximoIX';
 export const CONTACT_EMAIL = 'hello@aximoix.com';
 export const MIN_AGE = 13;
-export const PLUS_PRICE = '$9.37';
+/** US list prices. Each store sets the price in your local currency from its own price tiers. */
+export const PLUS_PRICE_APPLE_US = '$9.39';
+export const PLUS_PRICE_GOOGLE_US = '$9.49';
 export const LEGAL_BASE_URL = 'https://aximoix.com/cyberplague';
 export const TERMS_URL = `${LEGAL_BASE_URL}/terms/`;
 export const PRIVACY_URL = `${LEGAL_BASE_URL}/privacy/`;

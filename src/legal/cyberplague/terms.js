@@ -2,7 +2,7 @@
 // website and the in-app text never drift apart.
 // CyberPlague Terms and Conditions — single source for the in-app view and public/terms/index.html.
 // Block format: ['h2'|'h3', id, text] · ['p', text] · ['ul', [items]]. Inline: **bold**, [label](url).
-import { CONTACT_EMAIL, EFFECTIVE_DATE, LEGAL_VERSION, MIN_AGE, PLUS_PRICE, PRIVACY_URL, PUBLISHER } from './meta.js';
+import { CONTACT_EMAIL, EFFECTIVE_DATE, LEGAL_VERSION, MIN_AGE, PLUS_PRICE_APPLE_US, PLUS_PRICE_GOOGLE_US, PRIVACY_URL, PUBLISHER } from './meta.js';
 
 export const TERMS = {
   id: 'terms',
@@ -46,11 +46,11 @@ export const TERMS = {
     ['h3', 'virtual-points', '4.2 Virtual points have no cash value'],
     ['p', `Mutation points, scores, achievements and other in-game items are part of the Game only. They have **no real-world monetary value**, can't be sold, transferred or exchanged for money or anything else, and may be reset or changed when we rebalance the Game.`],
     ['h3', 'plus', '4.3 CyberPlague+ subscription'],
-    ['p', `**CyberPlague+** is a single optional monthly subscription, priced at **${PLUS_PRICE} per month** in the United States or the nearest price tier the Apple App Store or Google Play offers in your country (shown before you buy, including any taxes). While it is active it includes:`],
+    ['p', `**CyberPlague+** is a single optional monthly subscription, Apple and Google set the price from their own price tiers and show it in your local store currency before you buy, including any taxes. In the United States it is currently **${PLUS_PRICE_APPLE_US} per month** on the App Store and **${PLUS_PRICE_GOOGLE_US} per month** on Google Play; elsewhere it is the nearest tier the store offers in your country. While it is active it includes:`],
     ['ul', [
       `ad-free play;`,
       `**Defender Mode** (**coming soon**, not yet available), where you play the security side;`,
-      `private leaderboards with friends;`,
+      `**private leaderboards with friends** (**coming soon**, not yet available);`,
       `other premium content we release for subscribers, such as extra scenarios and cosmetics.`,
     ]],
     ['p', `Features marked **coming soon** are not part of the Game yet, and the subscription price is not a payment for them or a promise of a release date; subscribe for what is available today. Some premium features may be released after you subscribe. The purchase screen always shows what is currently included. We may add, change or remove premium features, but we won't remove ad-free play while your subscription is active.`],
