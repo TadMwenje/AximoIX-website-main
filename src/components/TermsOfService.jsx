@@ -210,6 +210,9 @@ function TermsOfService() {
 
         <h2 id="cipherrush">18. Our apps and games, including CipherRush</h2>
         <p>
+          <strong>CyberPlague</strong> has its own terms: see the <a href="/cyberplague/terms/">CyberPlague Terms &amp; Conditions</a>.
+        </p>
+        <p>
           CipherRush is a cybersecurity puzzle game made and run by AximoIX, available on iOS, Android and the web. This section adds to the rest of these terms for anyone who plays it. If this section and the rest of these terms disagree, this section wins for CipherRush.
         </p>
 

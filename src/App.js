@@ -28,6 +28,7 @@ import {
 const SplineComponent = lazy(() => import('./components/SplineComponent'));
 const PrivacyPolicy = lazy(() => import('./components/PrivacyPolicy'));
 const TermsOfService = lazy(() => import('./components/TermsOfService'));
+const CyberPlagueLegal = lazy(() => import('./components/CyberPlagueLegal'));
 
 // Icon mapping for services
 const iconMap = {
@@ -1224,6 +1225,16 @@ function App() {
         <Route path="/terms" element={
           <Suspense fallback={<div style={{ minHeight: '100vh', background: '#000' }} />}>
             <TermsOfService />
+          </Suspense>
+        } />
+        <Route path="/cyberplague/terms" element={
+          <Suspense fallback={<div style={{ minHeight: '100vh', background: '#000' }} />}>
+            <CyberPlagueLegal which="terms" />
+          </Suspense>
+        } />
+        <Route path="/cyberplague/privacy" element={
+          <Suspense fallback={<div style={{ minHeight: '100vh', background: '#000' }} />}>
+            <CyberPlagueLegal which="privacy" />
           </Suspense>
         } />
         <Route path="*" element={mainPageContent} />

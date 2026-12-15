@@ -16,6 +16,16 @@ const pages = [
     route: 'terms',
     title: 'Terms of Service | AximoIX',
     description: 'The terms for using the AximoIX website, services and apps (including CipherRush), plus our rules on copying our software and security testing.'
+  },
+  {
+    route: 'cyberplague/terms',
+    title: 'Terms & Conditions | CyberPlague by AximoIX',
+    description: 'Terms and Conditions for CyberPlague, the satirical cyber-outbreak strategy game by AximoIX: 13+ age rule, fair play, ads and the CyberPlague+ subscription.'
+  },
+  {
+    route: 'cyberplague/privacy',
+    title: 'Privacy Policy | CyberPlague by AximoIX',
+    description: 'How CyberPlague by AximoIX handles sign-in, gameplay, ad consent and purchase data, and how to delete your account.'
   }
 ];
 

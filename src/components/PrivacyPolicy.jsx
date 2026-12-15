@@ -151,6 +151,9 @@ function PrivacyPolicy() {
 
         <h2 id="cipherrush">12. Our apps and games, including CipherRush</h2>
         <p>
+          <strong>CyberPlague</strong> has its own privacy policy, which explains what that game collects and how to delete your account: see the <a href="/cyberplague/privacy/">CyberPlague Privacy Policy</a>.
+        </p>
+        <p>
           CipherRush is a cybersecurity puzzle game made and run by AximoIX, on iOS, Android and the web. This section explains what it collects. Everything else in this policy applies to it too.
         </p>
 
