@@ -49,11 +49,11 @@ export const TERMS = {
     ['p', `**CyberPlague+** is a single optional monthly subscription, priced at **${PLUS_PRICE} per month** in the United States or the nearest price tier the Apple App Store or Google Play offers in your country (shown before you buy, including any taxes). While it is active it includes:`],
     ['ul', [
       `ad-free play;`,
-      `**Defender Mode**, where you play the security side;`,
+      `**Defender Mode** (**coming soon**, not yet available), where you play the security side;`,
       `private leaderboards with friends;`,
       `other premium content we release for subscribers, such as extra scenarios and cosmetics.`,
     ]],
-    ['p', `Some premium features may be released after you subscribe. The purchase screen always shows what is currently included. We may add, change or remove premium features, but we won't remove ad-free play while your subscription is active.`],
+    ['p', `Features marked **coming soon** are not part of the Game yet, and the subscription price is not a payment for them or a promise of a release date; subscribe for what is available today. Some premium features may be released after you subscribe. The purchase screen always shows what is currently included. We may add, change or remove premium features, but we won't remove ad-free play while your subscription is active.`],
     ['h3', 'billing', '4.4 Billing, renewal and cancellation'],
     ['ul', [
       `Payment is charged to your Apple ID or Google Play account when you confirm the purchase.`,

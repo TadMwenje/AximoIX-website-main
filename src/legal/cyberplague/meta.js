@@ -5,7 +5,7 @@
 export const LEGAL_VERSION = '1.0';
 export const EFFECTIVE_DATE = 'December 15, 2026';
 export const PUBLISHER = 'AximoIX';
-export const CONTACT_EMAIL = 'support@aximoix.com';
+export const CONTACT_EMAIL = 'hello@aximoix.com';
 export const MIN_AGE = 13;
 export const PLUS_PRICE = '$9.37';
 export const LEGAL_BASE_URL = 'https://aximoix.com/cyberplague';
