@@ -23,7 +23,7 @@ export const TERMS = {
 
     ['h2', 'accounts', '3. Accounts, handles and fair play'],
     ['h3', 'sign-in', '3.1 Signing in'],
-    ['p', `You sign in with a supported third-party account (**Google Sign-In** or **Sign in with Apple**). We never ask for or store a password. You are responsible for keeping your Google or Apple account secure and for activity on your CyberPlague account. One account per person.`],
+    ['p', `You sign in with a supported third-party account (**Google Sign-In** or **Sign in with Apple**) or with a **handle and password** you create in the Game. If you use a password, choose one you don't use anywhere else and keep it safe: these accounts have no email address, so we can't reset a forgotten password. You are responsible for keeping your sign-in secure and for activity on your CyberPlague account. One account per person.`],
     ['h3', 'handles', '3.2 Player handles'],
     ['ul', [
       `Handles must be 3–16 characters long and use only letters, numbers, underscores (_) or hyphens (-). A short tag (for example #3D3C) is added to keep handles unique.`,

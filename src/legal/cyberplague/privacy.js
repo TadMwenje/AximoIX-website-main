@@ -14,7 +14,7 @@ export const PRIVACY = {
   blocks: [
     ['h2', 'summary', '1. The short version'],
     ['ul', [
-      `No passwords: you sign in with Google or Apple.`,
+      `Sign in with Google or Apple, or with a handle and password. We store passwords only as a one-way hash, never in readable form.`,
       `We never store your date of birth. We only keep the result of the age check.`,
       `Ads are **non-personalised by default**, and personalised ads are only possible if you are 18+ and opt in.`,
       `Your handle and scores are public on leaderboards. Your email address never is.`,
@@ -25,6 +25,7 @@ export const PRIVACY = {
     ['h2', 'collect', '2. What we collect'],
     ['h3', 'collect-account', '2.1 Account and sign-in'],
     ['ul', [
+      `**If you create a handle and password:** your handle and a one-way hash of your password (bcrypt). We never see or store the password itself, and these accounts have no email address.`,
       `**From Google or Apple:** a unique account identifier, your email address (Apple may give us a private relay address instead) and, if you share it, your name. We use your name only on your device to suggest a handle; we don't store it on our servers.`,
       `**Your handle and tag** (for example Wraith#3D3C).`,
       `**Session tokens** that keep you signed in, stored on your device and, in hashed form, on our servers.`,
@@ -81,7 +82,7 @@ export const PRIVACY = {
     ['p', `You can delete your CyberPlague account and its data at any time:`],
     ['ul', [
       `**In the Game:** Profile & Settings → **Delete account**. This removes your profile, handle, runs, achievements, leaderboard entries, friends and consent records from our servers, and clears your session from the device.`,
-      `**Without the app:** email **[${CONTACT_EMAIL}](mailto:${CONTACT_EMAIL}?subject=CyberPlague%20account%20deletion)** with "CyberPlague account deletion" in the subject, from the email address linked to your Google or Apple sign-in, and include your handle#tag if you know it. We'll confirm the request and delete the account within 30 days.`,
+      `**Without the app:** email **[${CONTACT_EMAIL}](mailto:${CONTACT_EMAIL}?subject=CyberPlague%20account%20deletion)** with "CyberPlague account deletion" in the subject, from the email address linked to your Google or Apple sign-in (or, for a handle-and-password account, from any address, including your handle#tag and the date you created it), and include your handle#tag if you know it. We'll confirm the request and delete the account within 30 days.`,
     ]],
     ['p', `Deleting your account **doesn't cancel CyberPlague+**. Cancel it in your App Store or Google Play subscriptions first. If you used Sign in with Apple, you can also stop using Apple ID with CyberPlague in your Apple ID settings.`],
 
